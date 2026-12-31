@@ -1,0 +1,101 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rajat Malik — AI Systems and ML Research Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f4ee"/>
+      <stop offset="55%" stop-color="#f2efe8"/>
+      <stop offset="100%" stop-color="#ebe6dc"/>
+    </linearGradient>
+    <linearGradient id="rim-top-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="glass-card-light" x1="752" y1="30" x2="1152" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#fbf8f2" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.78"/>
+    </linearGradient>
+    <radialGradient id="ambient-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 40) rotate(18) scale(520 220)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="micro-grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#111110" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="grid-fade-light" x1="620" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.4"/>
+    </linearGradient>
+    <mask id="grid-mask-light">
+      <rect x="620" y="0" width="580" height="260" fill="url(#grid-fade-light)"/>
+    </mask>
+  </defs>
+
+  <!-- Outer Warm Paper Surface -->
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="18" fill="url(#bg-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="18" fill="url(#ambient-light)"/>
+  <rect x="620" y="1" width="579" height="258" rx="18" fill="url(#micro-grid-light)" mask="url(#grid-mask-light)"/>
+  <line x1="20" y1="1.5" x2="1180" y2="1.5" stroke="url(#rim-top-light)" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="18" stroke="#111110" stroke-opacity="0.13" stroke-width="1.5"/>
+
+  <!-- Brand Monogram Mark (rajatmalik.online geometric R) -->
+  <g transform="translate(52, 34)">
+    <rect x="0" y="0" width="38" height="38" rx="10" fill="#111110" fill-opacity="0.06" stroke="#111110" stroke-opacity="0.16" stroke-width="1"/>
+    <g transform="translate(9.5, 9) scale(0.82)">
+      <path d="M0.643 1.475c0 0.814 0.668 1.475 1.49 1.475H14.49c1.408 0 2.568 0.43 3.48 1.29 0.91 0.861 1.366 1.967 1.366 3.32 0 1.25 -0.456 2.274 -1.367 3.072 -0.911 0.78 -2.07 1.168 -3.479 1.168H9.12c-0.824 0 -1.491 0.66 -1.491 1.475 0 0.815 0.667 1.475 1.491 1.475h5.93l5.342 8.482c0.332 0.512 0.797 0.768 1.398 0.768 0.663 0 1.129 -0.256 1.398 -0.768 0.269 -0.533 0.217 -1.096 -0.155 -1.69l-4.753 -7.56c1.284 -0.574 2.299 -1.414 3.044 -2.52 0.746 -1.127 1.119 -2.427 1.119 -3.902 0 -1.496 -0.342 -2.807 -1.026 -3.934 -0.662 -1.127 -1.594 -2.008 -2.795 -2.643C17.42 0.327 16.044 0 14.49 0H2.134C1.311 0 0.643 0.66 0.643 1.475Z" fill="#111110"/>
+    </g>
+  </g>
+
+  <!-- Eyebrow Role Label -->
+  <text x="106" y="58" fill="#5c5852" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.2">AI SYSTEMS  ·  ML ARCHITECTURE RESEARCH</text>
+
+  <!-- Hero Title -->
+  <text x="52" y="132" fill="#111110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6">Rajat Malik</text>
+
+  <!-- Positioning Subtitle -->
+  <text x="52" y="168" fill="#5c5852" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Production AI agents, verified distributed systems &amp; hybrid-attention LMs.</text>
+
+  <!-- Credential & Focus Pills -->
+  <g font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">
+    <rect x="52" y="196" width="136" height="30" rx="15" fill="#ffffff" fill-opacity="0.72" stroke="#111110" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="120" y="215" fill="#2c2a27" text-anchor="middle">Ex-EDSHODH LLP</text>
+
+    <rect x="198" y="196" width="166" height="30" rx="15" fill="#ffffff" fill-opacity="0.72" stroke="#111110" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="281" y="215" fill="#2c2a27" text-anchor="middle">Hybrid LLMs · JEPA</text>
+
+    <rect x="374" y="196" width="154" height="30" rx="15" fill="#ffffff" fill-opacity="0.72" stroke="#111110" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="451" y="215" fill="#2c2a27" text-anchor="middle">Python · Go · Rust</text>
+
+    <rect x="538" y="196" width="156" height="30" rx="15" fill="#111110" stroke="#111110" stroke-width="1"/>
+    <text x="616" y="215" fill="#f2efe8" text-anchor="middle">rajatmalik.online</text>
+  </g>
+
+  <!-- Right Warm Crystal Telemetry Ledger -->
+  <g>
+    <rect x="748" y="30" width="404" height="200" rx="14" fill="url(#glass-card-light)" stroke="#111110" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="764" y1="31" x2="1136" y2="31" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1"/>
+
+    <!-- Card Header -->
+    <circle cx="774" cy="58" r="4" fill="#059669"/>
+    <text x="788" y="62" fill="#5c5852" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8">VERIFIED SIGNALS</text>
+    <text x="1128" y="62" fill="#5c5852" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" text-anchor="end">CS &apos;27</text>
+
+    <line x1="768" y1="78" x2="1132" y2="78" stroke="#111110" stroke-opacity="0.1" stroke-width="1"/>
+
+    <!-- Row 1: kda-engram-220m -->
+    <text x="768" y="108" fill="#111110" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">kda-engram-220m</text>
+    <text x="1132" y="108" fill="#46433e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" text-anchor="end">-20.3% PPL · 27/27 16K</text>
+    <line x1="768" y1="124" x2="1132" y2="124" stroke="#111110" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Row 2: wiki-multihop-qa-500k -->
+    <text x="768" y="154" fill="#111110" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">wiki-multihop-500k</text>
+    <text x="1132" y="154" fill="#46433e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" text-anchor="end">18.8K+ HF downloads</text>
+    <line x1="768" y1="170" x2="1132" y2="170" stroke="#111110" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Row 3: Nexus & Companion -->
+    <text x="768" y="200" fill="#111110" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">Nexus · Companion</text>
+    <text x="1132" y="200" fill="#46433e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" text-anchor="end">6-svc AI · 19 crates</text>
+  </g>
+</svg>
